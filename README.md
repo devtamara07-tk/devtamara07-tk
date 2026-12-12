@@ -8,6 +8,7 @@ I used to work as a technician on motors and machines, so one question follows m
 
 - 🐾 **[taiwan-animal-shelter-analysis](https://github.com/devtamara07-tk/taiwan-animal-shelter-analysis)**: are stray pets in Kaohsiung getting enough support? Government open data, a presentation, and a [live dashboard](https://devtamara07-tk.github.io/taiwan-animal-shelter-analysis/live_dashboard.html) that updates itself. Inspired by my cat Puddin.
 - ⚙️ **[machine-failure-prediction](https://github.com/devtamara07-tk/machine-failure-prediction)**: predicting machine failures 24 hours ahead from sensor readings and error logs (recall 0.98 with a decision tree).
+- 🔩 **[motor-accelerated-life-testing](https://github.com/devtamara07-tk/motor-accelerated-life-testing)**: how long does a motor last? A simulated accelerated life test with a Weibull-Arrhenius model, early-warning rules, and a [live dashboard](https://devtamara07-tk.github.io/motor-accelerated-life-testing/dashboard.html). Includes a lesson on hidden failure modes.
 - 🎓 **[student-course-selection-sql](https://github.com/devtamara07-tk/student-course-selection-sql)**: a command-line course selection system built with Python and SQLite.
 
 ## What I'm learning
