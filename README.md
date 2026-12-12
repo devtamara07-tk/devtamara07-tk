@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Tamara 候旦妮 👋
 
-<!--
-**devtamara07-tk/devtamara07-tk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mechanical engineer in Kaohsiung, Taiwan, learning to turn data and Python into useful tools. 住在高雄的機械工程師，正在學習用資料和 Python 解決問題。
 
-Here are some ideas to get you started:
+I used to work as a technician on motors and machines, so one question follows me everywhere: **can we know before it breaks?**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+- 🐾 **[taiwan-animal-shelter-analysis](https://github.com/devtamara07-tk/taiwan-animal-shelter-analysis)**: are stray pets in Kaohsiung getting enough support? Government open data, a presentation, and a [live dashboard](https://devtamara07-tk.github.io/taiwan-animal-shelter-analysis/live_dashboard.html) that updates itself. Inspired by my cat Puddin.
+- ⚙️ **[machine-failure-prediction](https://github.com/devtamara07-tk/machine-failure-prediction)**: predicting machine failures 24 hours ahead from sensor readings and error logs (recall 0.98 with a decision tree).
+- 🎓 **[student-course-selection-sql](https://github.com/devtamara07-tk/student-course-selection-sql)**: a command-line course selection system built with Python and SQLite.
+
+## What I'm learning
+
+Python, machine learning (scikit-learn), SQL, and web scraping. Long term, I want to build AI tools that make engineering work easier.
+
+## Tools
+
+Python · pandas · scikit-learn · SQLite · Matplotlib · Folium · GeoPandas
